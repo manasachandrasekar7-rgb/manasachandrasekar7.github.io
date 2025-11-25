@@ -1,0 +1,189 @@
+<!--
+  Portfolio - Minimal + Dark (index.html)
+  Instructions: Save this file as index.html in a GitHub repository named username.github.io
+  (or any repo and enable Pages from main branch / root). See bottom of this file for quick GitHub Pages instructions.
+  The user's uploaded PDF is available at the path: /mnt/data/Key Acheivements - Portfolio.pdf
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Key Achievements</title>
+  <meta name="description" content="Clinical Operations | Research & Clinical Trials | Practice & Program Development" />
+  <style>
+    :root{
+      --bg:#0b0d0f; /* dark */
+      --card:#0f1113;
+      --muted:#9aa3ab;
+      --accent:#5cc8ff;
+      --glass: rgba(255,255,255,0.03);
+      --radius:14px;
+      --maxw:900px;
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--bg),#071218);color:#e6eef4}
+    .wrap{max-width:var(--maxw);margin:40px auto;padding:28px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;gap:14px;align-items:center}
+    .avatar{width:64px;height:64px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7bffda);display:flex;align-items:center;justify-content:center;color:#071218;font-weight:700;font-size:18px}
+    h1{margin:0;font-size:24px;letter-spacing:-0.2px}
+    p.lead{margin:4px 0 0;color:var(--muted)}
+
+    nav{display:flex;gap:12px}
+    a.btn{padding:8px 12px;border-radius:10px;background:var(--glass);text-decoration:none;color:var(--accent);font-weight:600;border:1px solid rgba(255,255,255,0.03)}
+
+    main{margin-top:20px;display:grid;grid-template-columns:1fr;gap:18px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(2,6,8,0.6);border:1px solid rgba(255,255,255,0.02)}
+    .section-title{display:flex;align-items:center;gap:10px}
+    .dot{width:10px;height:10px;border-radius:50%;background:var(--accent)}
+    ul{margin:12px 0 0;padding-left:18px;color:#d7e6ee}
+    li{margin-bottom:8px;line-height:1.45}
+
+    footer{margin-top:22px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;align-items:center}
+
+    /* responsive */
+    @media(min-width:900px){main{grid-template-columns:1fr 360px}}
+
+    /* small print */
+    .pdf-link{display:inline-block;margin-top:12px;color:var(--accent);font-weight:600}
+
+    /* toggle theme (switch between dark/minimal light) */
+    .theme-toggle{padding:6px 10px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted);cursor:pointer}
+    .light{--bg:#f6f8fa;--card:#ffffff;--muted:#4b5563;--accent:#0b6cff;color-scheme:light;color:#0b1620}
+    .light body{background:var(--bg)}
+
+  </style>
+</head>
+<body>
+  <div class="wrap" id="page">
+    <header>
+      <div class="brand">
+        <div class="avatar">M</div>
+        <div>
+          <h1>Manas — Clinical Operations & Research</h1>
+          <p class="lead">Clinical operations • Research & clinical trials • Program development</p>
+        </div>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center">
+        <nav>
+          <a class="btn" href="#clinical">Clinical</a>
+          <a class="btn" href="#research">Research</a>
+          <a class="btn" href="#practice">Practice</a>
+        </nav>
+        <button class="theme-toggle" id="toggle">Toggle Light</button>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="card" id="clinical">
+          <div class="section-title">
+            <div class="dot"></div>
+            <h2 style="margin:0">Clinical Operations & Patient Care</h2>
+          </div>
+          <ul>
+            <li>Independently managed chart preparation for 3 physicians and 5 nurse practitioners across 3 locations within two days of training, ensuring accurate, complete, and compliant patient records.</li>
+            <li>Oversaw lab orders, MRI/PET Amyloid prior authorizations, and peer-to-peer scheduling, optimizing provider time and accelerating patient access to diagnostics.</li>
+            <li>Proactively addressed increased PET Amyloid denials by collaborating with Kirsten Leath (GE Healthcare) to improve insurance appeal success rates.</li>
+            <li>Expanded patient access by identifying and onboarding new DAT Scan locations, reducing commute times for the Waxahachie community.</li>
+          </ul>
+        </div>
+
+        <div class="card" id="research" style="margin-top:14px">
+          <div class="section-title">
+            <div class="dot"></div>
+            <h2 style="margin:0">Research & Clinical Trials</h2>
+          </div>
+          <ul>
+            <li>Partnered with Rachel Herth (GE Healthcare) to secure Neurology Care’s role as Site 0 in a Donanemab and Leqembi post-infusion study—achieved within four months of joining.</li>
+            <li>Cleaned and screened 300+ EMR records (eCW) for eligibility in the Focal Epilepsy Decentralized Trial (PRAXIS Precision Medicine) and successfully enrolled 4 patients within one month.</li>
+            <li>Created marketing materials using Canva to enhance recruitment for ongoing trials and public outreach.</li>
+          </ul>
+        </div>
+
+        <div class="card" id="practice" style="margin-top:14px">
+          <div class="section-title">
+            <div class="dot"></div>
+            <h2 style="margin:0">Practice & Program Development</h2>
+          </div>
+          <ul>
+            <li>Led the redesign of the practice’s website and social media (LinkedIn, Instagram, Facebook) to better reflect patient care values and increase community engagement.</li>
+            <li>Consistently achieved 200+ billable PCM units per month (30-, 60-, and 90-day intervals) while being recognized by patients for exceptional care quality.</li>
+            <li>Implemented project management tools to streamline workflows, track study progress, and provide team training materials.</li>
+            <li>Trained and mentored new staff members on research compliance, documentation, and operational efficiency.</li>
+          </ul>
+        </div>
+
+      </section>
+
+      <aside>
+        <div class="card">
+          <h3 style="margin-top:0">Contact</h3>
+          <p style="margin:6px 0">Email: <a href="mailto:you@example.com" style="color:var(--accent);text-decoration:none">you@example.com</a></p>
+          <p style="margin:6px 0">Location: Waxahachie area</p>
+
+          <a class="pdf-link" href="/mnt/data/Key Acheivements - Portfolio.pdf" target="_blank">Download PDF — Key Achievements</a>
+
+          <hr style="margin:14px 0;border:0;border-top:1px solid rgba(255,255,255,0.03)">
+          <p style="margin:0;color:var(--muted);font-size:13px">Quick links</p>
+          <p style="margin:8px 0 0"><a href="#clinical" class="pdf-link">Clinical Ops</a><br><a href="#research" class="pdf-link">Research</a></p>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3 style="margin-top:0">Download / Source</h3>
+          <p style="margin:6px 0">This single-file site is ready to be uploaded to GitHub Pages. See the instructions at the bottom of the file for simple git commands.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div>Built with ♥ • Minimal + Dark theme</div>
+      <div style="opacity:0.9;font-size:13px">Last updated: Nov 24, 2025</div>
+    </footer>
+  </div>
+
+  <script>
+    const page = document.getElementById('page');
+    const toggle = document.getElementById('toggle');
+    let light = false;
+    toggle.addEventListener('click', ()=>{
+      light = !light;
+      document.documentElement.classList.toggle('light', light);
+      toggle.textContent = light ? 'Toggle Dark' : 'Toggle Light';
+    });
+
+    // Smooth scrolling for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    });
+  </script>
+
+  <!--
+    Quick GitHub Pages instructions:
+    1) Create a repo named: yourusername.github.io OR any repo for a project site.
+    2) Place this file as index.html at the repository root (commit to main branch).
+    3) On GitHub -> Settings -> Pages -> Source -> Deploy from a branch -> main / (root)
+    4) Wait a few minutes and visit https://yourusername.github.io or https://yourname.github.io/repo
+
+    Quick git commands (locally):
+      mkdir portfolio-site && cd portfolio-site
+      echo "(put index.html here)" > index.html
+      git init
+      git add index.html
+      git commit -m "Initial site"
+      git branch -M main
+      git remote add origin git@github.com:yourusername/yourusername.github.io.git
+      git push -u origin main
+  -->
+</body>
+</html>
